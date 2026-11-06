@@ -1,0 +1,11 @@
+parameter,median,err_16,err_84,type
+T_K,5364.5325,805.5609,1072.6874,posterior
+lambda_peak_um,0.4444,0.0403,0.0336,posterior
+log_L_MBB,43.3065,0.0590,0.0814,posterior
+log_L_5100,43.5833,0.0207,0.0199,posterior
+L5100_over_L_MBB,1.8902,0.3287,0.2502,posterior
+beta_UV,-1.0508,0.4337,0.5069,posterior
+M_UV,-14.7951,0.2766,0.3183,posterior
+jump_ratio_model,1.2004,0.3904,0.4685,posterior
+balmer_break_direct,1.1658,0.4534,0.6559,detection
+srcid,23355.0000,nan,nan,direct
