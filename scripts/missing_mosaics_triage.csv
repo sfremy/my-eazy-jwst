@@ -1,0 +1,12 @@
+srcid,ra,dec,zspec,dja_file,missing_band,reason
+219000,53.16137,-27.73766,6.82151,gds-grizli-v7.0-fix_phot.fits,f150w,Fit error: Arrays do not overlap.
+132229,53.20399,-27.7721,7.25383,gds-grizli-v7.0-fix_phot.fits,f150w,Fit error: Arrays do not overlap.
+4685,189.0962931,62.2391438,7.4159017,gdn-grizli-v7.0-fix_phot.fits,f150w,Fit error: Invalid vmin or vmax
+398,53.20400899930361,-27.77211442900382,7.24752023960155,gds-grizli-v7.0-fix_phot.fits,f150w,Fit error: Arrays do not overlap.
+11757,268.361906,65.191893,6.57291,nexus-nep-grizli-v7.4_phot.fits,f150w,Missing rest-UV (F150W) mosaic
+24175,3.57983163662,-30.40156918527,7.0356536,abell2744clu-grizli-v7.0-fix_phot.fits,f444w,Missing F444W mosaic
+13123,3.5798285586361156,-30.40156942018814,7.0370483,abell2744clu-grizli-v7.0-fix_phot.fits,f444w,Missing F444W mosaic
+15383,3.5835345523876256,-30.39667857268421,7.037048,abell2744clu-grizli-v7.0-fix_phot.fits,f444w,Missing F444W mosaic
+16594,3.5972026964921247,-30.394328688267255,7.0346375,abell2744clu-grizli-v7.0-fix_phot.fits,f444w,Missing F444W mosaic
+20466,3.6404083925047726,-30.386437606203685,8.509481,abell2744clu-grizli-v7.0-fix_phot.fits,f444w,Missing F444W mosaic
+28876,3.5695974262993713,-30.373223042575773,7.0362444,abell2744clu-grizli-v7.0-fix_phot.fits,f444w,Missing F444W mosaic

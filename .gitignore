@@ -12,3 +12,5 @@ images/
 lrd_data/
 highres_spectra/
 scripts/dja_mosaic_cache/
+scripts/example_files/
+scripts/continuum_data/
